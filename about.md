@@ -1,17 +1,24 @@
 ---
 layout: page
-title: About me
+title: About
 permalink: /about/
 ---
 
-My name is Yan. I love Python and OpenSource very much 😎
+I'm **Yan Savitskii** - **Software Engineer at wundersoft**, engineer, and builder. I work across backend, frontend and ML, and I write here about engineering, products and the tools I use every day.
 
-### More Information
+### What I do
 
-I have been interested in programming since childhood. I create my own startups and do freelance work. I live and do research in Moscow. My favorite languages are Python, Typescript, and Rust. It is a pleasure to meet you ❤️.
+- **Software Engineer at wundersoft** - engineering.
+- **Engineering** - Python, TypeScript and Rust, with an interest in ML.
+- **Writing** - practical notes on software, startups and developer tooling.
 
-### Contact me
+### Stack
 
-📱 Telegram: [@JanSavitskiy](https://t.me/raffnamalinovom)
+`Python` `TypeScript` `Rust` `ML` `Backend` `Frontend` `Automation`
 
-📧 Email: [savitskiy.log@gmail.com](savitskiy.log@gmail.com)
+### Contact
+
+- GitHub: [@activist404](https://github.com/activist404)
+- Telegram: [@activist404](https://t.me/activist404)
+- Email: [savitskiy.log@gmail.com](mailto:savitskiy.log@gmail.com)
+- Company: [wundersoft.tech](https://wundersoft.tech)

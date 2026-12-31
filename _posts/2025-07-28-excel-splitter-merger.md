@@ -2,7 +2,7 @@
 layout: post
 title: Excel Splitter & Merger - Ultimate File Processing Tool
 date: 2025-07-28 15:34 +0300
-author: Yan Savitskiy
+author: Yan Savitskii
 categories: [productivity, tools]
 tags: [excel, automation, python]
 ---
@@ -47,25 +47,22 @@ Perfect for international teams with:
 | Template Support | Reuse formatting presets |
 | CLI & GUI | Adapts to your workflow |
 
-![Excel Splitter Interface]({{ site.baseurl }}/images/splitter-ui.png)
-*The intuitive interface simplifies complex operations*
-
 ## Why Users Love It
 
 > "Saved us 20 hours/month on payroll processing!"  
-> — Finance Team, TechCorp
+> - Finance Team, TechCorp
 
 > "Merged 50 regional reports in minutes instead of days"  
-> — National Retail Chain
+> - National Retail Chain
 
 ## Get Started Today
 
 Available as:
-- Open-source version ([GitHub](https://github.com/jansavitskiy/excel-splitter))
+- Open-source version ([GitHub](https://github.com/activist404/excel-splitter))
 - Enterprise edition (with priority support)
 
-[Download Now](https://github.com/jansavitskiy/excel-splitter/releases){: .btn .btn-primary }
+[Download Now](https://github.com/activist404/excel-splitter/releases){: .btn .btn-primary }
 
 ---
 
-<small>Found a bug or need a custom feature? [Contact me](mailto:savitskiy.logr@gmail.com) for consulting options.</small>
+<small>Found a bug or need a custom feature? [Contact me](mailto:savitskiy.log@gmail.com) for consulting options.</small>

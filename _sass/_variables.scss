@@ -1,27 +1,58 @@
 
 //
-// VARIABLES
+// VARIABLES - white / black tech theme
 //
 
-// Colors
-$blue: #4183C4;
+// Core palette
+$bg: #ffffff;
+$bg-soft: #f8fafc;
+$bg-elevated: #f1f5f9;
+$panel: #ffffff;
+$border: #e2e8f0;
+$border-strong: #0f172a;
+$ink: #0b1220;
 
-// Grays
-$black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
-$lightGray: #eee;
-$white: #fff;
+// Accents
+$accent: #0284c7;
+$accent-2: #0f172a;
+$accent-3: #059669;
+$accent-warm: #d97706;
+
+// Text
+$text: #1e293b;
+$text-soft: #334155;
+$muted: #64748b;
+$dim: #94a3b8;
+$heading: #0b1220;
+
+// Base colors
+$white: #ffffff;
+$black: #000000;
+
+// Legacy aliases (kept for safe imports)
+$blue: $accent;
+$darkerGray: $text;
+$darkGray: $text;
+$gray: $muted;
+$lightGray: #f1f5f9;
 
 // Font stacks
-$helvetica: Helvetica, Arial, sans-serif;
-$helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
+$body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+$display: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+$helvetica: $body;
+$helveticaNeue: $display;
 $georgia: Georgia, serif;
 
-// Mobile breakpoints
+// Breakpoints
 @mixin mobile {
-  @media screen and (max-width: 640px) {
+  @media screen and (max-width: 720px) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media screen and (max-width: 960px) {
     @content;
   }
 }

@@ -3,15 +3,35 @@ layout: default
 ---
 
 <article class="post">
-  <h1>{{ page.title }}</h1>
+  <header class="post-header">
+    <a class="back-link" href="{{ site.baseurl }}/">← cd ..</a>
+
+    <h1>{{ page.title }}</h1>
+
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span class="meta-sep">/</span>
+      <span>{{ content | strip_html | number_of_words | divided_by: 200 | plus: 1 }} min read</span>
+      {% if page.categories %}
+        <span class="meta-sep">/</span>
+        <span class="post-category">{{ page.categories | join: " · " }}</span>
+      {% endif %}
+    </div>
+
+    {% if page.tags %}
+      <div class="post-tags">
+        {% for tag in page.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}
+      </div>
+    {% endif %}
+  </header>
 
   <div class="entry">
     {{ content }}
   </div>
 
-  <div class="date">
-    Written on {{ page.date | date: "%B %e, %Y" }}
-  </div>
-
   {% include disqus.html %}
+
+  <footer class="post-footer-nav">
+    <a class="btn" href="{{ site.baseurl }}/">← All articles</a>
+  </footer>
 </article>

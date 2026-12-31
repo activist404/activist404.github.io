@@ -2,17 +2,64 @@
 layout: default
 ---
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
+<section class="hero">
+  <div class="terminal">
+    <div class="terminal-bar">
+      <span class="dot dot-red"></span>
+      <span class="dot dot-yellow"></span>
+      <span class="dot dot-green"></span>
+      <span class="terminal-title">yan@blog</span>
+    </div>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
+    <div class="terminal-body">
+      <p class="hero-command"><span class="prompt">$</span> whoami</p>
+      <h1>{{ site.name }}</h1>
+      <p class="hero-bio">Software Architect at wundersoft.tech</p>
 
-      <div class="entry">
-        {{ post.excerpt }}
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="{{ site.baseurl }}/about/">About me</a>
+        <a class="btn" href="https://t.me/{{ site.telegram }}" target="_blank" rel="noopener">Telegram</a>
       </div>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
+      <p class="prompt-line"><span class="prompt">$</span> ls ./posts <span class="cursor">▋</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="posts-section">
+  <div class="section-head">
+    <h2><span class="hash">#</span> Latest articles</h2>
+    <div class="search-box">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="search-input" type="search" placeholder="grep posts..." aria-label="Search articles">
+    </div>
+  </div>
+
+  <div class="posts" id="posts-list">
+    {% for post in site.posts %}
+      <article class="post-card" data-title="{{ post.title | downcase | escape }}" data-tags="{{ post.tags | join: ' ' | downcase | escape }}">
+        <div class="post-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+          {% if post.categories %}
+            <span class="meta-sep">/</span>
+            <span class="post-category">{{ post.categories | join: " · " }}</span>
+          {% endif %}
+        </div>
+
+        <h3 class="post-title"><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h3>
+
+        <p class="post-excerpt">{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 34 }}</p>
+
+        <div class="post-footer">
+          <div class="post-tags">
+            {% for tag in post.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}
+          </div>
+          <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">read article <span>→</span></a>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+
+  <p class="empty-state" id="empty-state" hidden>No articles found.</p>
+</section>
